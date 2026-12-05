@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.Pages.TeamSetupPage"
+             Title="Tournament Setup">
+    <ScrollView Padding="20" >
+        <VerticalStackLayout Spacing="16">
+            <Label Text="Tournament Setup" FontSize="26" FontAttributes="Bold"> </Label>
+            <Label Text="Enter 4 teams to generate the fixtures" FontSize="14" TextColor="DarkGrey"></Label>
+
+            <Label Text="Team 1" FontSize="13" FontAttributes="Bold"></Label>
+            <Border>
+                <Entry x:Name="Team1Entry"
+               Placeholder="Team 1"
+               MaxLength="20"
+               ReturnType="Next"
+               ClearButtonVisibility="WhileEditing" />
+            </Border>
+
+            <Label Text="Team 2" FontSize="13" FontAttributes="Bold"></Label>
+            <Border>
+                <Entry x:Name="Team2Entry"
+    Placeholder="Team 2"
+    MaxLength="20"
+    ReturnType="Next"
+    ClearButtonVisibility="WhileEditing" />
+            </Border>
+
+            <Label Text="Team 3" FontSize="13" FontAttributes="Bold"></Label>
+            <Border>
+                <Entry x:Name="Team3Entry"
+    Placeholder="Team 3"
+    MaxLength="20"
+    ReturnType="Next"
+    ClearButtonVisibility="WhileEditing" />
+            </Border>
+
+            <Label Text="Team 4" FontSize="13" FontAttributes="Bold"></Label>
+            <Border>
+                <Entry x:Name="Team4Entry"
+    Placeholder="Team 4"
+    MaxLength="20"
+    ReturnType="Done"
+    ClearButtonVisibility="WhileEditing" />
+            </Border>
+
+            <Label x:Name="ErrorLabel"
+       TextColor="#DC2626"
+       FontSize="13"
+       IsVisible="False" />
+
+            <Button Text="Generate Tournament"
+        HeightRequest="50"
+        CornerRadius="12"
+        Clicked="OnGenerateTournamentClicked" />
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

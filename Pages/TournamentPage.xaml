@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.Pages.TournamentPage"
+             Title="Tournament">
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="16">
+            <Label Text="Matches and Scores" FontSize="30" BackgroundColor="Black"></Label>
+           
+                <VerticalStackLayout x:Name="MatchesContainer" 
+                         Spacing="10" 
+                         Padding="15" />
+
+            <Label Text="Final Standings"></Label>
+            <Grid ColumnDefinitions="Auto, *, Auto, Auto, Auto, Auto, Auto"
+      ColumnSpacing="8">
+                <Label Grid.Column="0" Text="#" FontAttributes="Bold" />
+                <Label Grid.Column="1" Text="Team" FontAttributes="Bold" />
+                <Label Grid.Column="2" Text="Pts" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+                <Label Grid.Column="3" Text="W" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+                <Label Grid.Column="4" Text="D" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+                <Label Grid.Column="5" Text="L" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+                <Label Grid.Column="6" Text="GD" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+            </Grid>
+
+            <VerticalStackLayout x:Name="StandingsContainer"
+                     Spacing="6" />
+
+            <Button Text="Update Standings"
+        Clicked="OnUpdateStandingsClicked" />
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
